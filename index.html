@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #667eea;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #667eea;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 0.5rem;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .item {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            border-left: 4px solid #667eea;
+        }
+
+        .item h3 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-meta {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-links {
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            color: #667eea;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .skill-grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dr. Jane Smith</h1>
+        <p>Professor of Computer Science | Research Scholar</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skill-grid">
+                <div class="skill-card">🐍 Python</div>
+                <div class="skill-card">☕ Java</div>
+                <div class="skill-card">🌐 Web Dev</div>
+                <div class="skill-card">🤖 Machine Learning</div>
+                <div class="skill-card">📊 Data Science</div>
+                <div class="skill-card">🗄️ Databases</div>
+            </div>
+        </section>
+
+        <section id="research">
+            <h2>Research</h2>
+            <div class="item">
+                <h3>AI in Healthcare: Recent Advances</h3>
+                <p class="item-meta">Published in IEEE 2023</p>
+                <p>Research on applying machine learning algorithms to medical imaging and diagnosis improvement.</p>
+                <div class="image-container">
+                    <img src="https://via.placeholder.com/500x300?text=Research+Paper" alt="Research">
+                </div>
+            </div>
+            <div class="item">
+                <h3>Quantum Computing Applications</h3>
+                <p class="item-meta">Published in ACM 2022</p>
+                <p>Exploring quantum algorithms for optimization problems in real-world scenarios.</p>
+            </div>
+        </section>
+
+        <section id="academics">
+            <h2>Academic Records</h2>
+            <div class="item">
+                <h3>Ph.D. in Computer Science</h3>
+                <p class="item-meta">University of Technology, 2015</p>
+                <p>Dissertation: Advanced Machine Learning Techniques</p>
+            </div>
+            <div class="item">
+                <h3>M.Tech in Information Technology</h3>
+                <p class="item-meta">National Institute of Technology, 2012</p>
+                <p>CGPA: 8.8/10</p>
+            </div>
+            <div class="item">
+                <h3>B.Tech in Computer Engineering</h3>
+                <p class="item-meta">Engineering College, 2010</p>
+                <p>CGPA: 8.5/10</p>
+            </div>
+        </section>
+
+        <section id="books">
+            <h2>Books Written</h2>
+            <div class="item">
+                <h3>Machine Learning Fundamentals</h3>
+                <p class="item-meta">Publisher: Tech Books International, 2021</p>
+                <p>A comprehensive guide to ML algorithms and their applications.</p>
+                <div class="image-container">
+                    <img src="https://via.placeholder.com/200x300?text=Book+Cover" alt="Book Cover">
+                </div>
+            </div>
+            <div class="item">
+                <h3>Data Science Handbook</h3>
+                <p class="item-meta">Publisher: Learning Press, 2020</p>
+                <p>Practical approach to data analysis and visualization techniques.</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects Guided</h2>
+            <div class="item">
+                <h3>Smart Healthcare Management System</h3>
+                <p class="item-meta">Student Team: 5 members</p>
+                <p>IoT-based system for real-time patient monitoring and health tracking.</p>
+            </div>
+            <div class="item">
+                <h3>Predictive Analytics Dashboard</h3>
+                <p class="item-meta">Student Team: 4 members</p>
+                <p>Web application for business intelligence and data visualization.</p>
+            </div>
+            <div class="item">
+                <h3>Autonomous Robotics Project</h3>
+                <p class="item-meta">Student Team: 6 members</p>
+                <p>Development of AI-powered autonomous navigation system.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Dr. Jane Smith. All rights reserved.</p>
+        <p>Email: jane.smith@university.edu | Phone: +1 (555) 123-4567</p>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+            <a href="#">GitHub</a>
+        </div>
+    </footer>
+</body>
+</html>
